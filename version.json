@@ -1,1 +1,7 @@
-{"min_version": "5.0.4", "latest": "5.0.4", "force": true, "block": true, "message": "MikuMikuToon 已更新到 5.0.4，请升级后再使用"}
+{
+  "min_version": "0.0.0",
+  "latest": "5.0.5",
+  "force": false,
+  "block": false,
+  "message": "MikuMikuToon 5.0.5 is now 100% open source under GPL-3.0-or-later."
+}
